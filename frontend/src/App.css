@@ -1,0 +1,240 @@
+
+/* 1. Basic Settings */
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+body {
+  font-family: Arial, sans-serif;
+  background: #f8f9ff;
+  color: #26324a;
+}
+
+.app {
+  width: 100%;
+}
+
+/* 2. Navigation Bar */
+.navbar {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  padding: 22px 8%;
+  background: white;
+}
+
+.logo {
+  color: #6655c7;
+  font-size: 27px;
+}
+
+.nav-links {
+  display: flex;
+  gap: 30px;
+}
+
+.nav-links a {
+  text-decoration: none;
+  color: #26324a;
+  font-weight: 500;
+}
+
+.nav-links a:hover {
+  color: #6655c7;
+}
+
+.login-btn {
+  background: #6655c7;
+  color: white;
+  border: none;
+  padding: 11px 25px;
+  border-radius: 25px;
+  cursor: pointer;
+}
+
+/* 3. Hero Section */
+.hero {
+  min-height: 490px;
+  padding: 80px 8%;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  gap: 50px;
+  background: linear-gradient(120deg, #eeeaff, #e6f5ff);
+}
+
+.hero-content {
+  max-width: 580px;
+}
+
+.tagline {
+  color: #7665d1;
+  font-size: 13px;
+  font-weight: bold;
+  letter-spacing: 2px;
+  margin-bottom: 18px;
+}
+
+.hero h1 {
+  font-size: 48px;
+  line-height: 1.2;
+  margin-bottom: 22px;
+}
+
+.description {
+  color: #68738a;
+  line-height: 1.8;
+  margin-bottom: 30px;
+}
+
+.primary-btn {
+  display: inline-block;
+  background: #6655c7;
+  color: white;
+  text-decoration: none;
+  padding: 14px 28px;
+  border-radius: 30px;
+}
+
+.primary-btn:hover,
+.login-btn:hover {
+  background: #5141a9;
+}
+
+/* 4. Hero Card */
+.hero-card {
+  background: white;
+  padding: 45px 35px;
+  width: 300px;
+  border-radius: 25px;
+  text-align: center;
+  box-shadow: 0 10px 35px #a6a0ce30;
+}
+
+.heart {
+  font-size: 65px;
+  color: #ed83ad;
+  margin-bottom: 15px;
+}
+
+.hero-card h2 {
+  margin-bottom: 15px;
+}
+
+.hero-card p {
+  color: #68738a;
+  line-height: 1.7;
+}
+
+/* 5. About Section */
+.about {
+  text-align: center;
+  padding: 85px 10%;
+}
+
+.about h2,
+.support h2 {
+  font-size: 32px;
+  margin-bottom: 20px;
+}
+
+.about > p:last-child {
+  max-width: 650px;
+  margin: auto;
+  line-height: 1.8;
+  color: #68738a;
+}
+
+/* 6. Support Section */
+.support {
+  text-align: center;
+  padding: 75px 8%;
+  background: #f0efff;
+}
+
+.cards {
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  gap: 25px;
+  margin-top: 40px;
+}
+
+.card {
+  background: white;
+  padding: 35px 25px;
+  border-radius: 18px;
+  box-shadow: 0 5px 20px #77777712;
+}
+
+.card span {
+  font-size: 38px;
+}
+
+.card h3 {
+  margin: 18px 0 12px;
+}
+
+.card p {
+  color: #68738a;
+  line-height: 1.7;
+}
+
+/* 7. Footer */
+footer {
+  background: #292746;
+  color: white;
+  text-align: center;
+  padding: 40px 20px;
+}
+
+footer h2 {
+  margin-bottom: 12px;
+}
+
+footer p {
+  margin-top: 10px;
+  color: #d4d2e5;
+  font-size: 14px;
+}
+
+/* 8. Mobile Design */
+@media (max-width: 768px) {
+  .navbar {
+    padding: 20px 5%;
+    flex-wrap: wrap;
+    gap: 18px;
+  }
+
+  .nav-links {
+    gap: 15px;
+    order: 3;
+    width: 100%;
+    justify-content: center;
+  }
+
+  .hero {
+    flex-direction: column;
+    text-align: center;
+    padding: 60px 6%;
+  }
+
+  .hero h1 {
+    font-size: 34px;
+  }
+
+  .hero-card {
+    width: 100%;
+    max-width: 350px;
+  }
+
+  .cards {
+    grid-template-columns: 1fr;
+  }
+
+  .about h2,
+  .support h2 {
+    font-size: 26px;
+  }
+}
